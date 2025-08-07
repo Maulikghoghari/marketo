@@ -1,0 +1,25 @@
+.filter-btn{
+    background-color: red;
+    color: white;
+    width: 100%;
+    font-weight: 800;
+    font-size: 18px;
+    padding: 8px 0px;
+}
+
+.filter-btn:hover{
+    color: red;
+}
+
+.filter{
+    border: 1px solid #ccc;
+    padding: 20px;
+}
+
+.slider{
+    color: red;
+}
+
+.title{
+    border-left: 4px solid red;
+}

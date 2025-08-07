@@ -1,0 +1,84 @@
+.card-title{
+    font-size: 18px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.card-text{
+    font-size: 14px;
+}
+
+.oldPrice{
+    color: red;
+    font-size: 20px;
+    opacity: 0.6;
+    text-decoration: line-through;
+}
+
+.newPrice{
+    color: red;
+    font-size: 20px;
+}
+
+.product-card {
+    text-align: center;
+    position: relative;
+    border: 1px solid rgba(59, 56, 56, 0.434);
+    border-radius: 10px;
+  }
+  
+  .glasses-img{
+    background-size: cover;
+    max-width: 100%;
+    height: auto;
+    padding: 0px 5px;
+  }
+
+  .image-container {
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .image-container img {
+    width: 100%;
+    display: block;
+  }
+  
+  .icons {
+    position: absolute;
+    z-index: 99;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    gap:10px;
+    font-size: 20px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+  
+  .image-container:hover .icons {
+    opacity: 1;
+  }
+  
+  .icons a {
+    cursor: pointer;
+    color: black;
+    border-radius: 50%;
+    padding: 2px 7px;
+  }
+
+  .icons a:hover{
+    background-color: red;
+    color: white;
+  }
+
+
+  @media(max-width:768px){
+    .image-container{
+      display: flex;
+      justify-content: center;
+    }
+  }
+
+  

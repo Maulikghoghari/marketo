@@ -1,0 +1,12 @@
+.features h2{
+    color: red;
+}
+
+.features h5{
+    margin-bottom: 2px;
+}
+
+.features-item{
+    box-shadow: 2px 2px 5px black;
+    padding: 25px 5px 0px;
+}

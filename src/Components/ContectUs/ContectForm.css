@@ -1,0 +1,26 @@
+.contact-form {
+    max-width: 800px;
+    margin: auto;
+  }
+  
+  .contact-form h2 {
+    font-weight: bold;
+  }
+  
+  .form-description {
+    color: #6c757d;
+    font-size: 1rem;
+    max-width: 600px;
+  }
+  
+  .form-control {
+    border: 1px solid #d1d1d1;
+    border-radius: 2px;
+    box-shadow: none;
+  }
+  
+  button {
+    background-color: #0069d9;
+    border: none;
+  }
+  

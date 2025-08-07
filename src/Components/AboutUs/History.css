@@ -1,0 +1,48 @@
+.about-content{
+    display: flex;
+    gap: 20px;
+}
+
+.history-back-text {
+    position: absolute;
+    z-index: 1;
+}
+
+.history-back-text h1 {
+    font-size: 130px;
+    opacity: 0.09;
+}
+
+.history-front-text {
+    padding-left: 10px;
+    padding-top: 80px;
+}
+
+.history-front-text h5{
+    color: rgb(98, 98, 255);
+    padding: 10px 0px;
+}
+
+.history-front-text h1{
+    font-weight: 700;
+    font-size: 45px;
+}
+
+.history-front-text p{
+    padding: 10px 0px;
+}
+
+.about-content h1{
+    color: rgb(98, 98, 255);
+}
+
+.history-img-container{
+    margin: auto 0px;
+    text-align: center;
+}
+
+.history-img{
+    object-fit: cover;
+    height: auto;
+    width: 100%;
+}

@@ -1,0 +1,54 @@
+.vision-content p{
+    line-height: 10px;
+}
+.vision-content {
+    padding-left: 20px;
+}
+
+.vision{
+    background-color: rgba(128, 128, 128, 0.094);
+}
+
+.vision-back-text {
+    position: absolute;
+    z-index: 1;
+}
+
+.vision-back-text h1 {
+    font-size: 110px;
+    opacity: 0.09;
+}
+
+.vision-front-text {
+    padding-left: 10px;
+    padding-top: 60px;
+}
+
+.vision-front-text h5{
+    color: rgb(98, 98, 255);
+    padding: 10px 0px;
+}
+
+.vision-front-text h1{
+    font-weight: 700;
+    font-size: 45px;
+}
+
+.vision-front-text p{
+    padding: 10px 0px;
+}
+
+.about-content h1{
+    color: rgb(98, 98, 255);
+}
+
+.vision-img-container{
+    margin: auto 0px;
+    text-align: center;
+}
+
+.vision-img{
+    object-fit: cover;
+    height: auto;
+    width: 100%;
+}

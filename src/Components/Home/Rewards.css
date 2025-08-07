@@ -1,0 +1,100 @@
+.rewards-text{
+    display: flex;
+    align-items: center;
+}
+
+.rewards-back-text {
+    position: absolute;
+    z-index: 1;
+}
+
+.rewards-back-text h1 {
+    font-size: 190px;
+    opacity: 0.10;
+}
+
+.rewards-front-text{
+    padding-left: 120px;
+    padding-top: 30px;
+    max-width: 700px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.old-price{
+    color: red;
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+
+.price{
+    color: red;
+    padding: 10px 0px;
+}
+
+.buy-btn{
+    text-decoration: none;
+    color: white;
+    background-color: rgb(212, 46, 46);
+    padding: 6px 25px;
+    font-size: 20px;
+    border-radius: 7px;
+}
+
+.rewares-img{
+    background-size: cover;
+    max-width: 100%;
+    height: auto;
+    transform: scale(1);
+    transition: transform 0.5s ease;
+}
+
+.rewares-img:hover{
+    transform: scale(1.03);
+}
+
+@media(max-width:786px){
+    .rewards-back-text h1 {
+        font-size: 100px;
+        margin: 0 auto;
+        display: flex;
+    }
+    .buy-btn{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .rewards-front-text{
+        padding-left: 10px;
+        padding-top: 30px;
+        max-width:100%;
+    }
+    .rewards-front-text h1{
+        font-size: 30px;
+        text-align: center;
+    }
+    .price{
+        font-size: 25px;
+        text-align: center;
+    }
+}
+
+@media(max-width:420px){
+    .rewards-back-text h1 {
+        font-size: 95px;
+        margin: 0 auto;
+        display: flex;
+    }
+    .rewards-front-text{
+        padding-left: 10px;
+        padding-top: 30px;
+        max-width:100%;
+    }
+    .rewards-front-text h1{
+        font-size: 30px;
+        text-align: center;
+    }
+    .price{
+        font-size: 25px;
+        text-align: center;
+    }
+}

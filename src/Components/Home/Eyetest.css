@@ -1,0 +1,31 @@
+.eye-test-img{
+    background-size: cover;
+    width: 100%;
+    border: 3px solid black;
+}
+
+.eyetest-content h1{
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.eyetest-content h3{
+    padding: 10px 0px;
+    font-size: 30px;
+}
+
+.booknow-btn{
+    color: white;
+    background-color: rgba(255, 0, 0, 0.959);
+    padding: 5px 19px;
+    font-size: medium;
+    font-weight: 700;
+    border: none;
+}
+
+
+@media(max-width:768px){
+    .eyetest-content{
+        text-align: center;
+    }
+}
